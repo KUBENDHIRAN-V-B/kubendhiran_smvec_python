@@ -1,0 +1,12 @@
+a = int(input("enter a number: "))
+b = int(input("enter a number: "))
+print(f"{'Addition:':<25}", a + b)
+print(f"{'Subtraction:':<25}", a - b)
+print(f"{'Multiplication:':<25}", a * b)
+if b != 0:
+    print(f"{'Division:':<25}", a / b)
+    print(f"{'Floor division:':<25}", a // b)
+    print(f"{'Modulus:':<25}", a % b)
+else:
+    print(f"{'Division:':<25}", "Undefined (division by zero)")
+print(f"{'Exponentiation:':<25}", a ** b)
