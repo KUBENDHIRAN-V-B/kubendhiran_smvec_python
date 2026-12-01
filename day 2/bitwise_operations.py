@@ -1,0 +1,7 @@
+a = int(input("enter a number: "))
+b = int(input("enter a number: "))
+print(bin(a))
+print(bin(b))
+print(f"{'AND':<10}:", a & b)
+print(f"{'OR':<10}:", a | b)
+print(f"{'XOR':<10}:", a ^ b)
